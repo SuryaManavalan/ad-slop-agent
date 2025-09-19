@@ -1,0 +1,4 @@
+    const clipDescriptions = [
+      "an indian man trying to apply to jobs manually, shedding a tear",
+      "an indian man having going crazy having fun at the club"
+    ];

@@ -1,0 +1,4 @@
+const clipDescriptions = [
+      "a man trying to apply to jobs manually, looking stressed and frustrated",
+      "a man having fun while earlybird is applying to jobs for him, having fun and hooping"
+    ];
